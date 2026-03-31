@@ -1,0 +1,205 @@
+Navbar
+.navbar 
+{ 
+  display: flex; 
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 40px 25px 40px;
+  background-color: #fbdbc8;
+  color: rgb(87, 3, 3);
+} 
+/* Logo text */ 
+.logo 
+{ 
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+ /*Project name*/ 
+ .ProjectName
+  {
+    justify-content: left;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+   /* List container */ 
+   .nav-links 
+   {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+  }
+   /* Normal links */ 
+   .nav-links a 
+   { 
+    text-decoration: none; 
+    font-weight: bold; 
+    color: rgb(87, 3, 3);
+    font-size: 20px;
+    transition: 0.3s;
+  } 
+  .nav-links a:hover 
+  { 
+    color: #ffd700; 
+  }
+   /* Contact button */ 
+   .btn 
+   { 
+     padding: 8px 14px;
+     border-radius: 5px;
+     border: 1px solid #ffd700;
+    }
+    .btn:hover
+    { 
+      background-color: #ffd700;
+      color: #000;
+    } 
+    /* ---------------------------- */ /* Responsive */ /* ---------------------------- */ 
+    @media (max-width: 768px)
+     { 
+      .nav-links 
+      { position: absolute;
+        top: 70px;
+        right: 0;
+        background-color: #0d1b2a;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 0;
+        display: none;
+      } 
+      .nav-links.active
+      { 
+        display: flex; 
+      } 
+      .hamburger 
+      {
+         display: flex;
+      }
+     }
+-----------------------
+homedivcss
+.divmain1
+{ display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 300px;
+  background-color:#fbdbc8; 
+  color: rgb(87,3,3);
+}
+.div1
+{ height: 150px;
+  width: 850px;
+  margin: 10px 10px 10px 5px;
+}
+ .div2
+ {
+  height: 30px;
+  width: 650px;
+  margin: 10px 30px 10px 50px;
+  padding:10px 10px 10px 10px;
+} 
+.div1 h1
+{ font-weight:bold; 
+  color: rgb(83, 4, 4);
+} 
+.div2 h1
+{ 
+  font-weight: 40;
+} 
+.div1_2
+{ margin: 10px 30px 10px 30px;
+  padding:10px 10px 10px 10px;
+}
+.divimg
+{ margin:0px 00px 0px 0px;
+  height: 300px;
+  width: 500px; 
+  background-color: rgb(87,3,3); 
+}
+----------------
+welcomecss
+.WelDiv
+{ 
+    display: flex;
+    height: 340px;
+    color: rgb(83,3,3);
+}
+.divText
+{ 
+    width: 650px;
+    height: 250px;
+    margin: 20px 40px 20px 160px;
+    padding: 20px 40px 20px 50px;
+    /* border: 2px solid black; */
+} 
+.divText h2{ 
+    font-weight: 60;
+} 
+.Ptext{ padding: 20px 0px; 
+    font-weight: 100;
+    font-size: 1.2vw;
+} 
+.divimgg{
+    height: 250px;
+    width: 300px;
+    margin: 50px 40px 20px 20px;
+    border: 2px solid black;
+} 
+.btnGetStart{
+    text-decoration: none;
+    background-color: rgb(83,3,3);
+    color: white; font-weight: 100;
+    padding: 8px 14px;
+    margin: 50px 0px 0px 0px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+
+--------------
+Experiencecss
+
+.ExperienceDiv
+{ 
+    display: flex; 
+    height: 340px;
+    color: rgb(83,3,3);
+} 
+.divTextt
+{ 
+    width: 650px;
+    height: 250px; 
+    margin: 20px 10px 20px 40px;
+    padding: 20px 40px 20px 50px; 
+    /* border: 2px solid black; */ 
+} 
+.divTextt h2
+{ 
+    font-weight: 60; 
+} 
+.Ptextt
+{
+    padding: 20px 0px; 
+    font-weight: 100;
+    font-size: 1.2vw;
+} 
+.divimggg
+{
+    height: 250px;
+    width: 300px;
+    margin: 80px 40px 20px 180px;
+    border: 2px solid black;
+} 
+.btnGetStartt
+{
+    text-decoration: none;
+    background-color: rgb(83,3,3);
+    color: white;
+    font-weight: 100;
+    padding: 8px 14px;
+    margin: 50px 0px 0px 0px;
+    border-radius: 5px;
+    border: 1px solid black;
+}

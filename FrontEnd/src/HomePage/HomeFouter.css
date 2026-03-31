@@ -1,0 +1,36 @@
+/* Footer Wrapper */
+.divfoot {
+    margin-top: 30px;
+    height: 6rem;
+}
+
+/* Horizontal Line */
+.footerhr {
+    margin-left: 100px;
+    margin-right: 100px;
+    border: none;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.4);
+}
+
+/* Footer Bar */
+.footer {
+    margin-top: 20px;
+    height: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(76, 116, 141, 0.45);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border-top: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+/* Footer Text */
+.footer-text {
+    font-size: 21px;
+    color: rgba(0, 0, 0, 0.9);
+    letter-spacing: 0.5px;
+}

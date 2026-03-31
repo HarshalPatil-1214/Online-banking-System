@@ -1,0 +1,109 @@
+.divmain1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  height: 17.75rem;
+  background: rgba(200, 225, 240, 0.45);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  color: rgba(15, 32, 54, 0.9);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+/* ---------------------------- */
+/*        Left Text Blocks       */
+/* ---------------------------- */
+
+.div1 {
+  height: 9.375rem;
+  width: 46vw;
+  margin: 0.6rem 0.6rem 0.6rem 1.6rem;
+}
+
+.div2 {
+  height: 2rem;
+  width: 42vw;
+  margin: 0.8rem 2.8rem 0.2rem 3.4rem;
+  padding: 0.2rem;
+}
+
+.div1 h1 {
+  font-weight: bold;
+  color: rgba(12, 61, 102, 0.95);
+}
+
+.div2 h1 {
+  font-weight: 400;
+  color: rgba(15, 50, 90, 0.85);
+}
+
+/* wrapper for div1 + div2 */
+.div1_2 {
+  margin: 0 0 2rem 0;
+  padding: 0.1rem;
+}
+
+/* ---------------------------- */
+/*        Right Image Box        */
+/* ---------------------------- */
+
+.polygondiv {
+  height: 17.75rem;
+  width: 98vw;
+  overflow: hidden;
+
+  clip-path: polygon(30% 0%,100% 0%,100% 100%,0% 100%);
+  background: rgba(18, 72, 120, 0.95);
+}
+
+.polyimg {
+  margin: 1rem 19rem;
+  height: 15.75rem;
+  width: 26vw;
+
+  background-image: url("../assets/HomeDivimg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  border-radius: 16px;
+  box-shadow: rgba(18, 72, 120, 0.95);
+}
+
+/* ---------------------------- */
+/*         Responsive Mode       */
+/* ---------------------------- */
+
+@media (max-width: 768px) {
+  .divmain1 {
+    flex-direction: column;
+    height: auto;
+    padding: 1rem 0;
+    text-align: center;
+  }
+
+  .div1,
+  .div2 {
+    width: 90%;
+    margin: 0.8rem auto;
+  }
+
+  .div1 h1,
+  .div2 h1 {
+    font-size: 1.1rem;
+  }
+
+  .polygondiv {
+    width: 100%;
+    clip-path: none;
+    height: 14rem;
+  }
+
+  .polyimg {
+    width: 80%;
+    height: 10rem;
+    margin: 1rem auto;
+  }
+}

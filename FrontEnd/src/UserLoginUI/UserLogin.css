@@ -1,0 +1,121 @@
+/* ====== Page Background ====== */
+.login-containerUser {
+  height:100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(116, 200, 233, 0.4);
+  /* padding: 20px; */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ====== Login Card ====== */
+.login-card {
+  background: #dad8d0;
+  width: 100%;
+  max-width: 420px;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  border-top: 5px solid rgb(87, 3, 3);
+}
+
+/* ====== Title ====== */
+.title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  color: rgb(87, 3, 3);
+  margin-bottom: 5px;
+}
+
+
+
+/* ====== Form ====== */
+.login-form .input-group {
+  margin-bottom: 16px;
+}
+
+.login-form2 label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: rgb(87, 3, 3);
+}
+
+.login-form2 input {
+  width: 92%;
+  padding: 11px;
+  border: 1px solid #d6b2ad;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-bottom: 10px;
+  background-color: #fafafa;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: rgb(87, 3, 3);
+  background-color: #fff;
+}
+
+/* ====== Login Button ====== */
+.login-btn2 {
+  width: 92%;
+  padding: 12px;
+  background: rgb(87, 3, 3);
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 10px;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+.login-btn:hover {
+  background: rgb(60, 2, 2);
+}
+
+/* ====== Links ====== */
+.extra-links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+}
+
+.extra-links a {
+  font-size: 13px;
+  color: rgb(87, 3, 3);
+  text-decoration: none;
+}
+
+.extra-links a:hover {
+  text-decoration: underline;
+}
+
+/* ====== Security Text ====== */
+.security-text {
+  text-align: center;
+  font-size: 12px;
+  color: rgb(87, 3, 3);
+  margin-top: 20px;
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 480px) {
+  .login-card {
+    padding: 22px;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+
+  .login-btn {
+    font-size: 14px;
+  }
+}

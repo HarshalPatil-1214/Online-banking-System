@@ -1,0 +1,95 @@
+
+
+.register-pagee {
+    min-height: 60vh;
+    
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 10px;
+    margin-top: 30px;
+    font-family: Arial, sans-serif;
+}
+
+
+.card {
+    width: 1050px;
+    background: #fdeed2;
+    border-radius: 6px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+}
+
+
+.card-header {
+    background: #7a1c1c;
+    color: #ffffff;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 6px 6px 0 0;
+}
+
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 10px 70px 10px 80px;
+}
+
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.form-group label {
+    font-size: 13px;
+    margin-bottom: 5px;
+    color: #7a1c1c;
+}
+
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 50vh;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+
+.form-group textarea {
+    
+    resize: none;
+    height: 40px;
+}
+
+
+.form-group.full {
+    grid-column: span 2;
+}
+
+
+.center {
+    text-align: center;
+}
+
+
+button {
+    background: #7a1c1c;
+    color: #fff;
+    width: 170px;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+button:hover {
+    opacity: 0.9;
+}

@@ -1,0 +1,52 @@
+
+
+.banks-container {
+ 
+  width: 1300px;
+  min-height: 75vh;
+  padding: 40px;
+  margin: 20px;
+  font-family: Arial, sans-serif;
+
+}
+
+.banks-header {
+  background-color: #7a1c1c;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 4px 4px 0 0;
+}
+
+.banks-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 5px;
+}
+
+.banks-table th {
+  background-color: #7a1c1c;
+  color: white;
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #b5b5b5;
+}
+
+.banks-table td {
+  padding: 8px;
+  font-size: 15px;
+  border: 1px solid #d1cfcf;
+  background-color: #fdeed2;
+  text-align: center;
+}
+
+.banks-table tr:nth-child(even) td {
+  background-color: #fff1d6;
+}
+
+.banks-table a {
+  color: #7a1c1c;
+  text-decoration: none;
+}

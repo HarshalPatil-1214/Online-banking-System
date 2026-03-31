@@ -1,0 +1,162 @@
+/* ---------------------------- */
+/*        Main Navbar           */
+/* ---------------------------- */
+.outerDiv-1{
+  height: auto;
+}
+.navbar-1{
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+
+  /* 25px → 1.5rem / 40px → 2.5rem */
+  padding: 0.5rem 0.5rem;
+  
+
+  background-color: rgba(47, 107, 133, 0.45);
+  color: rgb(87, 3, 3);
+  
+}
+.logoAndProName
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.functiondiv-1{
+  margin-right: 3rem ;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo text */
+.logo img {
+  height: 60px;
+  width: 60px;
+  mix-blend-mode: multiply;
+  font-size: 1.0rem; /* 22px */
+  font-weight: bold;
+  letter-spacing: 0.06rem; /* 1px */
+}
+
+/* Project Name */
+.ProjectName {
+ 
+  font-size: 1.4rem;
+  font-weight: bold;
+  letter-spacing: 0.06rem;
+}
+
+/* ---------------------------- */
+/*       Nav Links              */
+/* ---------------------------- */
+
+.nav-links {
+  display: flex;
+  list-style: none;
+
+  /* 25px → 1.5rem */
+  gap: 1.0rem;
+}
+
+/* Normal links */
+.nav-links a {
+  text-decoration: none;
+  font-weight: bold;
+
+  color: rgb(87, 3, 3);
+  font-size: 1.25rem; /* 20px */
+
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: blue;
+}
+
+/* Buttons */
+.btn {
+  padding: 0.5rem 0.9rem; /* 8px 14px */
+  border-radius: 0.3rem;  /* 5px */
+  border: 1px solid #ffd700;
+}
+
+.btn:hover {
+  background-color: #ffd700;
+  color: #000;
+}
+/* ---------------------------- */
+/*        Login Dropdown        */
+/* ---------------------------- */
+
+.login-dropdown {
+  position: relative;
+  cursor: pointer;
+}
+
+.btnLogin {
+  font-weight: bold;
+  font-size: 1.25rem;
+  color: rgb(87, 3, 3);
+}
+
+.login-menu {
+  position: absolute;
+  top: 2.5rem;
+  right: 0;
+  background-color:rgba(47, 107, 133, 0.45);
+  border-radius: 6px;
+  min-width: 200px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+  list-style: none;
+  padding: 0.5rem 0;
+  z-index: 2000;
+}
+
+.login-menu li {
+  padding: 0.6rem 1rem;
+}
+
+.login-menu li a {
+  text-decoration: none;
+  color: rgb(87, 3, 3);
+  font-weight: bold;
+  display: block;
+}
+
+.login-menu li:hover {
+  background-color: #f0f0f0;
+}
+
+/* ---------------------------- */
+/*         Responsive           */
+/* ---------------------------- */
+
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 4.3rem; /* 70px → 4.3rem */
+    right: 0;
+    width: 100%;
+
+    background-color: #0d1b2a;
+
+    flex-direction: column;
+    align-items: center;
+
+    gap: 1.25rem; /* 20px */
+    padding: 1.25rem 0;
+
+    display: none;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}

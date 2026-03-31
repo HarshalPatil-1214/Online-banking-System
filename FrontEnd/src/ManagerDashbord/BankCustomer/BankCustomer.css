@@ -1,0 +1,96 @@
+
+.accounts-page {
+
+
+  width: 1300px;
+  min-height: 75vh;
+  padding: 40px;
+  margin: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.accounts-card {
+  background: #fff4dd;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.accounts-title {
+  background: #7a1c1c;
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.search-bar label {
+  font-weight: bold;
+}
+
+.search-bar input {
+  padding: 6px 10px;
+  border: 1px solid #999;
+  border-radius: 4px;
+}
+
+.search-btn {
+  background: #7a1c1c;
+  color: #fff;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.search-btn:hover {
+  background: #7a1c1c;
+}
+
+.accounts-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.accounts-table th {
+  background: #7a1c1c;
+  color: #fff;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.accounts-table td {
+  padding: 8px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.action-btn {
+
+  width: auto;
+  background: #7a1c1c;
+  color: #fff;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.action-btn:hover {
+  background: #7a1c1c;
+}
+
+.status-open {
+  color: green;
+  font-weight: bold;
+}

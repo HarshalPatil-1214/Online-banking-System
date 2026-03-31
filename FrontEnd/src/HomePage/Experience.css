@@ -1,0 +1,115 @@
+.ExperienceDiv {
+  display: flex;
+  height: auto; /* 340px */
+  color: rgba(15, 32, 54, 0.9);
+  background: transparent;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* ---------------------------- */
+/*       Right Text Section     */
+/* ---------------------------- */
+
+.divTextt {
+  width: 45vw;
+  height: auto;
+  margin: 2.25rem 0.6rem 2.25rem 2.5rem;
+  padding: 1.25rem 2.5rem 1.25rem 3rem;
+
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(0, 40, 80, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.divTextt h2 {
+  font-weight: 600;
+  color: rgba(12, 61, 102, 0.95);
+}
+
+.Ptextt {
+  padding: 1.25rem 0;
+  font-weight: 300;
+  font-size: 1.2vw;
+  color: rgba(20, 40, 70, 0.85);
+}
+
+/* ---------------------------- */
+/*       Left Image Box         */
+/* ---------------------------- */
+
+.divimggg {
+  height: 18.6rem;
+  width: 27.75rem;
+  margin: 3rem 2.5rem 1.25rem 7rem;
+
+  background-image: url("../assets/images3.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 10px 28px rgba(0, 40, 80, 0.18);
+}
+
+/* ---------------------------- */
+/*           Button             */
+/* ---------------------------- */
+
+.btnGetStartt {
+  text-decoration: none;
+  background: rgba(18, 72, 120, 0.95);
+  color: #ffffff;
+
+  font-weight: 300;
+  padding: 0.5rem 0.9rem;
+  margin-top: 3rem;
+
+  border-radius: 0.4rem;
+  border: none;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btnGetStartt:hover {
+  background: rgba(12, 61, 102, 1);
+  transform: translateY(-2px);
+}
+
+/* ---------------------------- */
+/*         Responsive View      */
+/* ---------------------------- */
+
+@media (max-width: 768px) {
+  .ExperienceDiv {
+    flex-direction: column;
+    height: auto;
+    padding: 1rem 0;
+    text-align: center;
+  }
+
+  .divimggg {
+    width: 80%;
+    height: 12rem;
+    margin: 1rem auto;
+  }
+
+  .divTextt {
+    width: 90%;
+    height: auto;
+    margin: 1rem auto;
+    padding: 1rem;
+  }
+
+  .Ptextt {
+    font-size: 3.8vw;
+    padding: 0.8rem 0;
+  }
+
+  .btnGetStartt {
+    margin-top: 1rem;
+  }
+}

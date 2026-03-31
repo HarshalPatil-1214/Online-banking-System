@@ -1,0 +1,91 @@
+
+
+.register-bank-page {
+    min-height: 60vh;
+    width: 900px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin: 30px;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    
+}
+
+.bank-card {
+    width: 950px;
+    background: #fdeed2;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+    
+}
+
+.bank-card-header {
+    background: #7a1c1c;
+    padding: 10px;
+    border-radius: 6px 6px 0 0;
+    text-align: center;
+    font-weight: bold;
+
+}
+
+.bank-card-header h2 {
+    color: #fff;
+    margin: 0;
+}
+
+.bank-form {
+    padding: 10px 70px 10px 80px;
+}
+
+.form-row1{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 13px;
+    margin-bottom: 5px;
+    color: #7a1c1c;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 40vh;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.form-group textarea {
+    resize: none;
+}
+
+.btn-wrapper {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.btn-wrapper button {
+    background: #7a1c1c;
+    color: #fff;
+    border: none;
+    padding: 8px 22px;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-wrapper button:hover {
+    background: #7a1c1c;
+}
